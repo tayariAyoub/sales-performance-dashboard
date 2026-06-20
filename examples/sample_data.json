@@ -1,0 +1,18 @@
+[
+  {
+    "month": "2026-05",
+    "salesperson": "Anna",
+    "revenue": 18500,
+    "cost": 10500,
+    "target": 17000,
+    "orders": 42
+  },
+  {
+    "month": "2026-06",
+    "salesperson": "David",
+    "revenue": 12200,
+    "cost": 7600,
+    "target": 16000,
+    "orders": 31
+  }
+]
